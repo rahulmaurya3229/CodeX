@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0a7d3b">
+  <title>Grameen Digital Saksharta</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="description" content="Learn essential digital skills for everyday life — phone basics, UPI payments, safety, government services — in English and Hindi. Works offline.">
+  <style>
+    :root{
+      --bg:#ffffff; --fg:#0a0a0a; --muted:#5a5a5a; --brand:#0a7d3b; --soft:#eef7f1; --card:#f8faf9;
+      --danger:#b3002d; --ok:#0a7d3b; --focus:#1a73e8;
+      --radius:14px; --pad:16px; --maxw:980px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:var(--brand);text-decoration:none}
+    a:focus,button:focus{outline:3px solid var(--focus);outline-offset:2px}
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:12px 16px}
+    header{position:sticky;top:0;z-index:3;background:#fff;border-bottom:1px solid #e9ecef}
+    .topbar{display:flex;align-items:center;gap:12px;justify-content:space-between;height:56px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700}
+    .logo{width:36px;height:36px;border-radius:10px;background:var(--brand);display:grid;place-items:center;color:#fff;font-size:20px}
+    .lang{display:flex;gap:8px}
+    .lang button{padding:8px 12px;border:1px solid #cdd6d1;background:#fff;border-radius:10px;cursor:pointer}
+    .lang button[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+    .hero{background:var(--soft);border-radius:var(--radius);padding:24px;margin-top:12px}
+    .hero h1{margin:0 0 10px;font-size:22px}
+    .hero p{margin:0;color:var(--muted)}
+    .cta{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+    .btn{padding:12px 14px;border:none;border-radius:12px;background:var(--brand);color:#fff;cursor:pointer}
+    .btn.secondary{background:#133e23}
+    .grid{display:grid;gap:12px}
+    @media(min-width:720px){.grid.cols-2{grid-template-columns:1fr 1fr}.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+    .card{background:var(--card);border:1px solid #e6eee8;border-radius:14px;padding:14px}
+    .card h3{margin:0 0 6px;font-size:18px}
+    details{background:#fff;border:1px solid #e6eee8;border-radius:12px;padding:10px}
+    details+details{margin-top:10px}
+    summary{cursor:pointer;font-weight:600}
+    .section{margin:18px 0}
+    .badge{display:inline-block;background:#e9f5ee;color:#0a7d3b;padding:2px 8px;border-radius:999px;font-size:12px}
+    .list{margin:8px 0 0 0;padding:0;list-style:disc inside}
+    footer{margin:22px 0 32px;color:var(--muted);font-size:14px}
+    .notice{padding:10px;border:1px dashed #cdd6d1;background:#fcfffd;border-radius:10px}
+    .big{font-size:18px}
+    .sr-only{position:absolute;left:-9999px}
+  </style>
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap topbar" role="navigation" aria-label="Top bar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">📱</div>
+        <div>Grameen Digital Saksharta</div>
+      </div>
+      <div class="lang" role="group" aria-label="Language">
+        <button id="lang-en" aria-pressed="true">EN</button>
+        <button id="lang-hi" aria-pressed="false">हिन्दी</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero" aria-label="Intro">
+      <h1 data-i18n="hero_title">Learn essential digital skills for everyday life</h1>
+      <p data-i18n="hero_tag">Phone basics, UPI payments, online safety, government services — simple lessons. Works offline.</p>
+      <div class="cta">
+        <button class="btn" data-i18n="cta_start">Start Learning</button>
+        <button class="btn secondary" data-i18n="cta_download">Download for Offline</button>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Highlights">
+      <div class="grid cols-3">
+        <div class="card"><h3>📶 <span data-i18n="feat_lowdata_t">Low Data</span></h3><p data-i18n="feat_lowdata_d">Fast on 2G/3G. No heavy images or fonts.</p></div>
+        <div class="card"><h3>🌐 <span data-i18n="feat_multi_t">Multilingual</span></h3><p data-i18n="feat_multi_d">English and Hindi. Add more easily.</p></div>
+        <div class="card"><h3>📦 <span data-i18n="feat_offline_t">Offline</span></h3><p data-i18n="feat_offline_d">Install to use without internet.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>🎓 <span data-i18n="courses_t">Courses</span> <span class="badge" data-i18n="courses_badge">Beginner friendly</span></h2>
+      <details>
+        <summary data-i18n="c1_t">Phone Basics</summary>
+        <ul class="list">
+          <li data-i18n="c1_1">Turning phone on/off, volume, battery and charging</li>
+          <li data-i18n="c1_2">Contacts, calls, SMS, camera</li>
+          <li data-i18n="c1_3">Wi‑Fi vs mobile data; saving data</li>
+        </ul>
+      </details>
+      <details>
+        <summary data-i18n="c2_t">UPI & Digital Payments</summary>
+        <ul class="list">
+          <li data-i18n="c2_1">Set up UPI safely; PIN and QR</li>
+          <li data-i18n="c2_2">Recognize fraud; never share OTP</li>
+          <li data-i18n="c2_3">Keep records; dispute a payment</li>
+        </ul>
+      </details>
+      <details>
+        <summary data-i18n="c3_t">Online Safety</summary>
+        <ul class="list">
+          <li data-i18n="c3_1">Strong PIN/password habits</li>
+          <li data-i18n="c3_2">Identify fake links and messages</li>
+          <li data-i18n="c3_3">Privacy settings and app permissions</li>
+        </ul>
+      </details>
+      <details>
+        <summary data-i18n="c4_t">Government Services</summary>
+        <ul class="list">
+          <li data-i18n="c4_1">IDs, certificates, and benefit schemes</li>
+          <li data-i18n="c4_2">Booking appointments online</li>
+          <li data-i18n="c4_3">Keeping documents safe</li>
+        </ul>
+      </details>
+      <details>
+        <summary data-i18n="c5_t">Agriculture & Markets</summary>
+        <ul class="list">
+          <li data-i18n="c5_1">Checking prices and weather</li>
+          <li data-i18n="c5_2">Selling produce and transport info</li>
+          <li data-i18n="c5_3">Community groups for updates</li>
+        </ul>
+      </details>
+      <details>
+        <summary data-i18n="c6_t">Health & Telemedicine</summary>
+        <ul class="list">
+          <li data-i18n="c6_1">Finding clinics and health info</li>
+          <li data-i18n="c6_2">Teleconsult basics and consent</li>
+          <li data-i18n="c6_3">Emergency numbers and first aid</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="section">
+      <h2>📚 <span data-i18n="resources_t">Resources</span></h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3 data-i18n="res_print_t">Printable Handouts</h3>
+          <ul class="list">
+            <li>UPI Safety Checklist (PDF)</li>
+            <li>Online Safety Poster (PNG)</li>
+            <li>Govt Services Quick Guide (PDF)</li>
+          </ul>
+          <p class="notice" data-i18n="res_print_n">Add your own PDFs/images to the same folder and link them here.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="res_centres_t">Local Training Centres</h3>
+          <ul class="list">
+            <li>Village Help Desk — Mon–Fri 10am–4pm</li>
+            <li>Community School ICT Lab — Sat 9am–1pm</li>
+            <li>Women’s SHG Digital Hour — Wed 3pm–5pm</li>
+          </ul>
+          <p class="notice" data-i18n="res_centres_n">Replace with real local centres and timings.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>🤝 <span data-i18n="vol_t">Volunteer & Trainers</span></h2>
+      <p data-i18n="vol_p">Join as a trainer or community volunteer. No prior experience needed. We provide materials and support.</p>
+      <button class="btn" data-i18n="vol_btn">Register Interest</button>
+    </section>
+
+    <section class="section">
+      <h2>ℹ️ <span data-i18n="faq_t">Frequently Asked Questions</span></h2>
+      <details>
+        <summary data-i18n="faq1_q">Does it work offline?</summary>
+        <p data-i18n="faq1_a">Yes. Open once with internet, then it installs and works without data.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq2_q">Is my data collected?</summary>
+        <p data-i18n="faq2_a">No personal data is collected by default. If you add forms, disclose clearly.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq3_q">Can I add more languages?</summary>
+        <p data-i18n="faq3_a">Yes. Extend the dictionary in the script and add a new language button.</p>
+      </details>
+    </section>
+
+    <footer>
+      <div>© <span id="y"></span> Grameen Digital Saksharta • <span data-i18n="foot_note">Community initiative for rural digital inclusion</span></div>
+    </footer>
+
+    <noscript>
+      <div class="notice big" role="alert">This app works best with JavaScript enabled. For offline use, open once with internet.</div>
+    </noscript>
+  </main>
+
+  <script>
+    // Year
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // i18n dictionary
+    const strings = {
+      en: {
+        hero_title:"Learn essential digital skills for everyday life",
+        hero_tag:"Phone basics, UPI payments, online safety, government services — simple lessons. Works offline.",
+        cta_start:"Start Learning",
+        cta_download:"Download for Offline",
+        feat_lowdata_t:"Low Data",
+        feat_lowdata_d:"Fast on 2G/3G. No heavy images or fonts.",
+        feat_multi_t:"Multilingual",
+        feat_multi_d:"English and Hindi. Add more easily.",
+        feat_offline_t:"Offline",
+        feat_offline_d:"Install to use without internet.",
+        courses_t:"Courses",
+        courses_badge:"Beginner friendly",
+        c1_t:"Phone Basics",
+        c1_1:"Turning phone on/off, volume, battery and charging",
+        c1_2:"Contacts, calls, SMS, camera",
+        c1_3:"Wi‑Fi vs mobile data; saving data",
+        c2_t:"UPI & Digital Payments",
+        c2_1:"Set up UPI safely; PIN and QR",
+        c2_2:"Recognize fraud; never share OTP",
+        c2_3:"Keep records; dispute a payment",
+        c3_t:"Online Safety",
+        c3_1:"Strong PIN/password habits",
+        c3_2:"Identify fake links and messages",
+        c3_3:"Privacy settings and app permissions",
+        c4_t:"Government Services",
+        c4_1:"IDs, certificates, and benefit schemes",
+        c4_2:"Booking appointments online",
+        c4_3:"Keeping documents safe",
+        c5_t:"Agriculture & Markets",
+        c5_1:"Checking prices and weather",
+        c5_2:"Selling produce and transport info",
+        c5_3:"Community groups for updates",
+        c6_t:"Health & Telemedicine",
+        c6_1:"Finding clinics and health info",
+        c6_2:"Teleconsult basics and consent",
+        c6_3:"Emergency numbers and first aid",
+        resources_t:"Resources",
+        res_print_t:"Printable Handouts",
+        res_print_n:"Add your own PDFs/images to the same folder and link them here.",
+        res_centres_t:"Local Training Centres",
+        res_centres_n:"Replace with real local centres and timings.",
+        vol_t:"Volunteer & Trainers",
+        vol_p:"Join as a trainer or community volunteer. No prior experience needed. We provide materials and support.",
+        vol_btn:"Register Interest",
+        faq_t:"Frequently Asked Questions",
+        faq1_q:"Does it work offline?",
+        faq1_a:"Yes. Open once with internet, then it installs and works without data.",
+        faq2_q:"Is my data collected?",
+        faq2_a:"No personal data is collected by default. If you add forms, disclose clearly.",
+        faq3_q:"Can I add more languages?",
+        faq3_a:"Yes. Extend the dictionary in the script and add a new language button.",
+        foot_note:"Community initiative for rural digital inclusion"
+      },
+      hi: {
+        hero_title:"रोज़मर्रा के कामों के लिए आवश्यक डिजिटल कौशल सीखें",
+        hero_tag:"फोन की बुनियादी बातें, UPI भुगतान, ऑनलाइन सुरक्षा, सरकारी सेवाएँ — आसान पाठ। बिना इंटरनेट भी चलेगा।",
+        cta_start:"सीखना शुरू करें",
+        cta_download:"ऑफ़लाइन डाउनलोड करें",
+        feat_lowdata_t:"कम डेटा",
+        feat_lowdata_d:"2G/3G पर तेज़। भारी इमेज/फॉन्ट नहीं।",
+        feat_multi_t:"बहुभाषी",
+        feat_multi_d:"अंग्रेज़ी और हिन्दी। अन्य भाषा जोड़ना आसान।",
+        feat_offline_t:"ऑफ़लाइन",
+        feat_offline_d:"इंस्टॉल करें और बिना इंटरनेट चलाएँ।",
+        courses_t:"पाठ्यक्रम",
+        courses_badge:"शुरुआती हेतु",
+        c1_t:"फोन की बुनियाद",
+        c1_1:"फोन ऑन/ऑफ, वॉल्यूम, बैटरी और चार्जिंग",
+        c1_2:"कॉन्टैक्ट, कॉल, SMS, कैमरा",
+        c1_3:"वाई‑फाई बनाम मोबाइल डेटा; डेटा बचत",
+        c2_t:"UPI व डिजिटल भुगतान",
+        c2_1:"UPI सुरक्षित सेटअप; PIN और QR",
+        c2_2:"ठगी पहचान; OTP कभी साझा न करें",
+        c2_3:"रिकॉर्ड रखें; भुगतान विवाद दर्ज करें",
+        c3_t:"ऑनलाइन सुरक्षा",
+        c3_1:"मज़बूत PIN/पासवर्ड आदतें",
+        c3_2:"फर्जी लिंक और संदेश पहचानें",
+        c3_3:"प्राइवेसी सेटिंग व ऐप परमिशन",
+        c4_t:"सरकारी सेवाएँ",
+        c4_1:"पहचान, प्रमाण पत्र और लाभ योजनाएँ",
+        c4_2:"ऑनलाइन अपॉइंटमेंट बुकिंग",
+        c4_3:"दस्तावेज़ सुरक्षित रखना",
+        c5_t:"कृषि व बाज़ार",
+        c5_1:"भाव और मौसम देखना",
+        c5_2:"उत्पाद बेचने व परिवहन जानकारी",
+        c5_3:"समुदाय समूहों से अपडेट",
+        c6_t:"स्वास्थ्य व टेलीमेडिसिन",
+        c6_1:"क्लिनिक व स्वास्थ्य जानकारी ढूँढना",
+        c6_2:"टेली‑कंसल्ट के मूल सिद्धांत व सहमति",
+        c6_3:"आपातकालीन नंबर व प्राथमिक उपचार",
+        resources_t:"संसाधन",
+        res_print_t:"प्रिंटेबल पर्चे",
+        res_print_n:"अपनी PDF/तस्वीरें इसी फ़ोल्डर में रखें और यहाँ लिंक करें।",
+        res_centres_t:"स्थानीय प्रशिक्षण केंद्र",
+        res_centres_n:"यहाँ वास्तविक केंद्रों व समय की जानकारी डालें।",
+        vol_t:"स्वयंसेवक व प्रशिक्षक",
+        vol_p:"ट्रेनर/स्वयंसेवक के रूप में जुड़ें। पहले का अनुभव आवश्यक नहीं। सामग्री व सहायता उपलब्ध।",
+        vol_btn:"रुचि दर्ज करें",
+        faq_t:"अक्सर पूछे जाने वाले प्रश्न",
+        faq1_q:"क्या यह ऑफ़लाइन चलता है?",
+        faq1_a:"हाँ। एक बार इंटरनेट के साथ खोलें, फिर बिना डेटा भी चलेगा।",
+        faq2_q:"क्या मेरा डेटा संग्रह होता है?",
+        faq2_a:"डिफ़ॉल्ट रूप से कोई निजी डेटा नहीं लिया जाता। फ़ॉर्म जोड़ें तो स्पष्ट सूचना दें।",
+        faq3_q:"क्या और भाषाएँ जोड़ सकते हैं?",
+        faq3_a:"हाँ। स्क्रिप्ट में शब्दकोश बढ़ाएँ और नई भाषा बटन जोड़ें।",
+        foot_note:"ग्रामीण डिजिटल समावेशन हेतु सामुदायिक पहल"
+      }
+    };
+
+    function applyLang(lang){
+      document.documentElement.lang = lang;
+      document.querySelectorAll("[data-i18n]").forEach(el=>{
+        const key = el.getAttribute("data-i18n");
+        const val = strings[lang][key];
+        if(val) el.textContent = val;
+      });
+      // update buttons
+      document.getElementById('lang-en').setAttribute('aria-pressed', lang==='en');
+      document.getElementById('lang-hi').setAttribute('aria-pressed', lang==='hi');
+      localStorage.setItem('lang', lang);
+    }
+
+    // Init language
+    const saved = localStorage.getItem('lang');
+    applyLang(saved || 'en');
+
+    document.getElementById('lang-en').addEventListener('click', ()=>applyLang('en'));
+    document.getElementById('lang-hi').addEventListener('click', ()=>applyLang('hi'));
+
+    // Service worker
+    if('serviceWorker' in navigator){
+      window.addEventListener('load', ()=>{
+        navigator.serviceWorker.register('./service-worker.js').catch(()=>{});
+      });
+    }
+  </script>
+</body>
+</html>
